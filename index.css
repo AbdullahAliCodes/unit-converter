@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 550px;
+    background-color: #F4F4F4;
+    text-align: center;
+}
+
+/* Header Section */
+.header-container {
+    background-color: #6943FF;
+    color: white;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+#input-el {
+    width: 120px;
+    height: 80px;
+    background: transparent;
+    border: 2px solid #B295FF;
+    border-radius: 5px;
+    color: white;
+    font-size: 58px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#convert-btn {
+    display: block;
+    margin: 0 auto;
+    width: 120px;
+    padding: 10px;
+    background-color: white;
+    color: #3D3D3D;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* Results Section */
+.results-container {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.result-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+h3 {
+    color: #5A537B;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #353535;
+    font-size: 14px;
+    margin: 0;
+}
