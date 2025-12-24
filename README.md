@@ -1,8 +1,8 @@
-# Unit Converter ⚖️
+# Unit Converter
 
 A sleek, responsive web application that performs instant conversions between metric and imperial units. This tool provides values for length, volume, and mass with high precision.
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 This is a client-side application that runs entirely in your web browser. There is no need for a local server or complex installation.
 
@@ -13,7 +13,7 @@ This is a client-side application that runs entirely in your web browser. There 
    - Double-click the **`index.html`** file to open it in your default web browser.
 
 
-## 📐 Conversion Rules
+## Conversion Rules
 
 The application uses the following standard conversion constants:
 - **Length**: 1 Meter = 3.281 Feet
